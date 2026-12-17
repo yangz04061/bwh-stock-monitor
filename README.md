@@ -24,7 +24,7 @@ docker compose up -d --build
 docker compose logs -f      # 查看运行日志
 ```
 
-私有仓库 clone 时需要 GitHub 账号和 [Personal Access Token](https://github.com/settings/tokens)（作为密码）。也可以在 GitHub 页面 Code → Download ZIP 下载后上传到 NAS。
+NAS 上没有 git 的话，也可以在 GitHub 页面 Code → Download ZIP 下载后上传到 NAS。
 
 群晖 Container Manager：把项目文件夹放到 NAS 上，创建 `.env`，然后 Container Manager → 项目 → 新增，路径选该文件夹，来源选"使用现有 docker-compose.yml"，构建并启动。
 
